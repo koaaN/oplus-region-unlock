@@ -15,7 +15,7 @@ import java.util.regex.Pattern;
 
 final class RootOps {
     private static final String MAIN_CLASS = "dev.oplus.regionunlock.RegionUnlock";
-    private static final String SU = "/system/bin/su";
+    private static final String SU = "su";
     private static final String ONEPLUS_13_PROJECT_ID = "23821";
     private static final String ONEPLUS_13T_PROJECT_ID = "24821";
     private static final String ONEPLUS_15_PROJECT_ID = "24831";
